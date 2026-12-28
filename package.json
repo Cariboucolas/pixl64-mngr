@@ -21,10 +21,10 @@
     "@tauri-apps/plugin-opener": "^2",
     "@tauri-apps/plugin-store": "^2.5.1",
     "ipaddr.js": "^2.5.0",
-    "pinia": "^4.1.0",
-    "vue": "^3.5.47",
-    "vue-i18n": "^11.5.0",
-    "vue-router": "^5.7.1"
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-i18n": "^11.5.2",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
